@@ -5,13 +5,31 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:textAlignment="inherit"
     tools:context=".MainActivity">
 
     <LinearLayout
         android:layout_width="353dp"
         android:layout_height="636dp"
+        android:gravity="center_vertical"
         android:orientation="vertical"
         tools:layout_editor_absoluteX="29dp"
-        tools:layout_editor_absoluteY="47dp"></LinearLayout>
+        tools:layout_editor_absoluteY="47dp">
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seja bem vindo ao nosso APP!"
+            android:textAlignment="center"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Entrar" />
+    </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
