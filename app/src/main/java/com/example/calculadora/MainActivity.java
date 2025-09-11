@@ -35,6 +35,22 @@ public class MainActivity extends AppCompatActivity {
                 //Destruir a tela
                 finish();
             }
+
         });
+
+        //Incluindo a ação do botão viagem
+        Button btViagem = findViewById(R.id.btViagem);
+        btViagem.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // Abrir a tela HomeActivity
+                Intent telaViagem = new Intent(MainActivity.this, viagemActivity.class);
+                //Inicializando a ação
+                startActivity(telaViagem);
+                //Destruir a tela
+                finish();
+            }
+        });
+
     }
 }
