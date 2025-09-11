@@ -23,7 +23,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
-            android:text="Calculadora"
+            android:text="@string/calculadora"
             android:textAlignment="center"
             android:textSize="30sp" />
 
@@ -32,27 +32,27 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
-            android:text="Somar Números" />
+            android:text="@string/somar_numeros" />
 
         <Button
             android:id="@+id/btSubtrair"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
-            android:text="Subtrair Números" />
+            android:text="@string/subtrair_numeros" />
 
         <Button
             android:id="@+id/btMultiplicar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
-            android:text="Multiplicar Números" />
+            android:text="@string/multiplicar_numeros" />
 
         <Button
             android:id="@+id/btDividir"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
-            android:text="Dividir Números" />
+            android:text="@string/dividir_numeros" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

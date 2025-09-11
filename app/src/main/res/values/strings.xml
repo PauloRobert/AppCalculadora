@@ -2,4 +2,9 @@
     <string name="app_name">Calculadora</string>
     <string name="titulo">Seja bem vindo ao nosso APP!</string>
     <string name="entrar">Entrar</string>
+    <string name="calculadora">Calculadora</string>
+    <string name="somar_numeros">Somar Números</string>
+    <string name="subtrair_numeros">Subtrair Números</string>
+    <string name="multiplicar_numeros">Multiplicar Números</string>
+    <string name="dividir_numeros">Dividir Números</string>
 </resources>
