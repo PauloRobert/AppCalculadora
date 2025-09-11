@@ -78,7 +78,12 @@ public class CalculaActivity extends AppCompatActivity implements View.OnClickLi
         }
 
         Toast.makeText(this,
-                "O resultado é: " .concat(String.valueOf(resultado)),
+                "O resultado da operação "
+                        + operacao + " entre "
+                        + etNumber1.getText() + " e "
+                        + etNumber2.getText()
+                        + " é: "
+                        .concat(String.valueOf(resultado)),
                 Toast.LENGTH_SHORT)
                 .show();
 
