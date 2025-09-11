@@ -47,8 +47,6 @@ public class MainActivity extends AppCompatActivity {
                 Intent telaViagem = new Intent(MainActivity.this, viagemActivity.class);
                 //Inicializando a ação
                 startActivity(telaViagem);
-                //Destruir a tela
-                finish();
             }
         });
 
