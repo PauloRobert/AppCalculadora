@@ -8,12 +8,15 @@
     tools:context=".HomeActivity">
 
     <LinearLayout
-        android:layout_width="346dp"
-        android:layout_height="631dp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="25dp"
         android:gravity="center_vertical"
         android:orientation="vertical"
-        tools:layout_editor_absoluteX="32dp"
-        tools:layout_editor_absoluteY="50dp">
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
 
         <TextView
             android:id="@+id/textView"
@@ -25,28 +28,28 @@
             android:textSize="30sp" />
 
         <Button
-            android:id="@+id/button"
+            android:id="@+id/btSomar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
             android:text="Somar Números" />
 
         <Button
-            android:id="@+id/button2"
+            android:id="@+id/btSubtrair"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
             android:text="Subtrair Números" />
 
         <Button
-            android:id="@+id/button3"
+            android:id="@+id/btMultiplicar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
             android:text="Multiplicar Números" />
 
         <Button
-            android:id="@+id/button4"
+            android:id="@+id/btDividir"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="25dp"
