@@ -30,10 +30,10 @@ public class HomeActivity extends AppCompatActivity implements View.OnClickListe
         btSomar.setOnClickListener(this);
 
         Button btSubtrair = findViewById(R.id.btSubtrair);
-        btSomar.setOnClickListener(this);
+        btSubtrair.setOnClickListener(this);
 
         Button btMultiplicar = findViewById(R.id.btMultiplicar);
-        btSomar.setOnClickListener(this);
+        btMultiplicar.setOnClickListener(this);
 
         Button btDividir = findViewById(R.id.btDividir);
         btDividir.setOnClickListener(this);
@@ -47,13 +47,16 @@ public class HomeActivity extends AppCompatActivity implements View.OnClickListe
         Intent telaCalcula = new Intent(HomeActivity.this, CalculaActivity.class);
 
         if(view.getId() == R.id.btSomar){
+            telaCalcula.putExtra("operacao", "somar");
 
         } else if (view.getId() == R.id.btSubtrair) {
+            telaCalcula.putExtra("operacao", "subtrair");
 
         } else if (view.getId() == R.id.btMultiplicar) {
+            telaCalcula.putExtra("operacao", "multiplicar");
             
         } else if (view.getId() == R.id.btDividir) {
-            
+            telaCalcula.putExtra("operacao", "dividir");
         }
 
         startActivity(telaCalcula);
