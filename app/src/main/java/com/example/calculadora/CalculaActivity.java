@@ -55,7 +55,7 @@ public class CalculaActivity extends AppCompatActivity implements View.OnClickLi
         EditText etNumber2 = findViewById(R.id.etNumber2);
 
         int n1 = Integer.parseInt(etNumber1.getText().toString());
-        inte n2 = Integer.parseInt(etNumber2.getText().toString());
+        int n2 = Integer.parseInt(etNumber2.getText().toString());
 
 
         TextView tvResultado = findViewById(R.id.tvResultado);
