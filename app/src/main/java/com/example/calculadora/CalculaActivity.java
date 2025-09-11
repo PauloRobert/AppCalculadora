@@ -82,6 +82,11 @@ public class CalculaActivity extends AppCompatActivity implements View.OnClickLi
                 Toast.LENGTH_SHORT)
                 .show();
 
+        //limpar os campos
+
+        etNumber1.setText("");
+        etNumber2.setText("");
+
     }
 
 }
