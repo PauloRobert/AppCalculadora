@@ -6,6 +6,7 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -15,6 +16,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class CalculaActivity extends AppCompatActivity implements View.OnClickListener {
 
+    private String operacao;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -36,6 +38,7 @@ public class CalculaActivity extends AppCompatActivity implements View.OnClickLi
         TextView tvTitulo = findViewById(R.id.tvTitulo);
         //Recebendo o valor da tela anterior
         String titulo = getIntent().getStringExtra("operacao");
+        operacao = titulo;
         tvTitulo.setText(titulo.concat(" Números"));
     }
 
@@ -46,6 +49,7 @@ public class CalculaActivity extends AppCompatActivity implements View.OnClickLi
             finish();
 
         } else if (view.getId() == R.id.btCalcular) {
+            calcular();
 
         }
     }
@@ -57,8 +61,27 @@ public class CalculaActivity extends AppCompatActivity implements View.OnClickLi
         int n1 = Integer.parseInt(etNumber1.getText().toString());
         int n2 = Integer.parseInt(etNumber2.getText().toString());
 
+        int resultado = 0;
+        switch (operacao){
+            case "Somar":
+                resultado = n1 + n2;
+                break;
+            case "Subtrair":
+                resultado = n1 - n2;
+                break;
+            case "Multiplicar":
+                resultado = n1 * n2;
+                break;
+            case "Dividir":
+                resultado = n1 / n2;
+                break;
+        }
 
-        TextView tvResultado = findViewById(R.id.tvResultado);
+        Toast.makeText(this,
+                "O resultado é: " .concat(String.valueOf(resultado)),
+                Toast.LENGTH_SHORT)
+                .show();
+
     }
 
 }
